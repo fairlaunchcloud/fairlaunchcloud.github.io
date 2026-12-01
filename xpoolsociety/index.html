@@ -14,9 +14,9 @@
     <!-- <button id="connectWalletBtn">Connect Wallet</button> -->
     <!-- <w3m-core-button></w3m-core-button> -->
     <button id="open-modal">Connect Wallet</button>
-    <h3>XPOOL COMMUNITY PROGRAM <br><a style="color: greenyellow;">| XCV PRICE : 1 XPOOL = 3.20 USDT |<br>
-      <a style="color: ghostwhite;">( 01 November - 30 November 2026 )<br><br>
-      <a style="color: yellow;">Next Price XCV : 1 XPOOL = 4.00 USDT</a><br><br>
+    <h3>XPOOL COMMUNITY PROGRAM <br><a style="color: aqua;">| XCV PRICE : 1 XPOOL = 4.00 USDT |<br>
+      <a style="color: ghostwhite;">( 01 December - 31 December 2026 )<br><br>
+      <a style="color: white;">Next Price XCV : 1 XPOOL = 5.00 USDT</a><br><br>
     <div style="display:flex; justify-content: center; margin-bottom: 10px;">
       <img src="xpool.png" style="width: 17%;" />
       <img src="arrow-left.png" style="width: 15%;" />
@@ -36,7 +36,7 @@
       </div>
     <div class="form">
       <label for="amount">Amount:</label>
-      <input type="number" id="amount" placeholder="Enter amount" min="16" max="250" onblur="validateAmount()"/>
+      <input type="number" id="amount" placeholder="Enter amount" min="20" max="250" onblur="validateAmount()"/>
 
       <label for="token">Token:</label>
       <select id="token">
@@ -73,8 +73,8 @@
     let amountInput = document.getElementById("amount");
     let value = parseInt(amountInput.value);
 
-    if (value < 16) {
-        amountInput.value = 16;
+    if (value < 20) {
+        amountInput.value = 20;
     } else if (value > 250) {
         amountInput.value = 250;
     }
